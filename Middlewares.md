@@ -12,7 +12,7 @@ The types of conversations in Telegram are as follows:
 In the example below we only receive updates that caused in a **private** conversation with the bot.
 
 The `api.php` file:
-```injectablephp
+```php
 use MohammadZarifiyan\Telegram\Services\Update;
 use Illuminate\Support\Facades\Route;
 
@@ -48,7 +48,7 @@ Current supported updates are in the below:
 In the example below we only receive **message** updates.
 
 The `api.php` file:
-```injectablephp
+```php
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
