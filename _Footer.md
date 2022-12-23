@@ -1,1 +1,1 @@
-Please read [Telegram documentation](https://core.telegram.org/bots/api)
+Please read [Telegram documentation](https://core.telegram.org/bots/api) to get better understanding about how to work with Telegram features.
