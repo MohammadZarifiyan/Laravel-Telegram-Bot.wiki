@@ -1,1 +1,1 @@
-Please read [Telegram documentation](https://core.telegram.org/bots/api) to get better understanding about how to work with this package.
+Please read [Telegram documentation](https://core.telegram.org/bots/api) to get dipper understanding about how to work with this package.
