@@ -1,0 +1,1 @@
+Please read [Telegram documentation](https://core.telegram.org/bots/api)
