@@ -1,5 +1,3 @@
-# Installation
-
 To install package in your project run following command in your project root folder.
 ```shell
 composer require mohammad-zarifiyan/telegram
